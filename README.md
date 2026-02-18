@@ -296,6 +296,7 @@ Enable AI agents to make autonomous payments.
 - [MCP Server Setup Guide](https://docs.cdp.coinbase.com/x402/mcp-server) - Complete installation instructions.
 - Embedded Wallet MCP - Electron-based wallet for MCP.
 - [Apollo Intelligence MCP Server](https://www.npmjs.com/package/@apollo_ai/mcp-proxy) - 26-tool MCP server covering intelligence feeds, crypto, OSINT, DeFi, proxy, and search. `npx @apollo_ai/mcp-proxy`. ([GitHub](https://github.com/bnmbnmai/mcp-proxy))
+- [x402 Tools MCP](https://github.com/kodos-vibe/x402-tools-mcp) - Private web search, scraping, and screenshots for AI agents. No API keys, pay per query with USDC on Base. Works with Claude Desktop via `npx @x402/tools-mcp`. [Live gateway](https://search.reversesandbox.com)
 
 ### Agent Frameworks
 
